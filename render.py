@@ -2,8 +2,7 @@
 """
 Render Hamid Naderi Yeganeh's "Mountains" procedurally from the equation panel.
 
-No image model, no raster source image, no AI image generation. This evaluates the
-mathematical functions per pixel.
+The published formula is translated into Python functions and evaluated per pixel.
 
 The posted formula panel is compressed. The dense J_s and K_v lines below are transcribed
 from the clearest readable crop of the social-media image, so this is a mathematical

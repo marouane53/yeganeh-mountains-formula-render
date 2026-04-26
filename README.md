@@ -3,8 +3,8 @@
 Procedural Python renderer for a mountain image based on Hamid Naderi Yeganeh's
 "Mountains" mathematical artwork.
 
-This project evaluates the transcribed mathematical functions per pixel. It does
-not use an image model, a raster source image, or AI image generation.
+This project translates the published formula into Python functions and evaluates
+them per pixel.
 
 ## Source and Attribution
 
@@ -12,9 +12,9 @@ This work is based on Hamid Naderi Yeganeh's published "Mountains" formula image
 
 https://x.com/naderi_yeganeh/status/2047677439648960855
 
-The formula panel in the social media image is compressed, so the implementation
-in `render.py` should be treated as a mathematical reconstruction rather than a
-guaranteed byte-for-byte copy of the author's original renderer.
+The formula panel in the social media image is compressed, so `render.py` should
+be treated as a Python reconstruction of the formula rather than a guaranteed
+byte-for-byte copy of the author's original renderer.
 
 Original artwork and formula concept: Hamid Naderi Yeganeh.
 
